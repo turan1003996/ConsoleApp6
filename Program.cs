@@ -1,6 +1,6 @@
 ﻿using System.Text.Json;
 
-namespace ConsoleApp12
+namespace ConsoleApp6
 {
     internal class Program
     {
